@@ -88,6 +88,31 @@ def current_vdot(default: float | None = None) -> float | None:
         return default
 
 
+# Смещение от темпа зоны «E» таблицы Дэниэлса до середины лёгкой зоны.
+# Такое же правило живёт в приложении (`app/domain/methodology.py`):
+# «E» — верх лёгкой зоны, середина — плюс 12 секунд.
+EASY_PACE_OFFSET_SEC = 12.0
+
+
+def easy_pace_sec(at: dict[str, Any]) -> float | None:
+    """Темп лёгкой зоны по текущей форме: «E» плюс 12 секунд.
+
+    Без формы или без справочника — None: темп не из чего взять, и
+    выдумывать его нельзя.
+    """
+    vdot = current_vdot()
+    if vdot is None:
+        return None
+    try:
+        from .daniels import zone_pace_sec
+        easy = zone_pace_sec("easy", vdot)
+    except Exception:  # noqa: BLE001
+        return None
+    if easy is None:
+        return None
+    return easy + EASY_PACE_OFFSET_SEC
+
+
 def macro_week_load(week: dict[str, Any], at: dict[str, Any],
                     quality_min: int | None = None,
                     vdot: float | None = None) -> dict[str, Any]:
@@ -99,7 +124,15 @@ def macro_week_load(week: dict[str, Any], at: dict[str, Any],
     структуре качественной работы из шаблона.
     """
     tp = ((at.get("current_form") or {}).get("training_paces") or {})
-    z2 = pace_sec(tp.get("Z2_pace", "5:45")) or 345
+    # Темп лёгкой зоны — от текущей формы: «E» из таблицы Дэниэлса плюс
+    # 12 секунд (середина зоны, а не её верх). Раньше здесь читалось
+    # ручное число из профиля, и при смене формы нагрузка недели
+    # продолжала считаться по старому темпу — минуты в макро и в
+    # пересчёте разъезжались, и guard это ловил.
+    #
+    # Ручной `Z2_pace` в профиле — запасной путь: если форму прочитать не
+    # удалось, темп остаётся прежним, а не выдуманным.
+    z2 = easy_pace_sec(at) or pace_sec(tp.get("Z2_pace", "5:45")) or 345
     thr = pace_sec(tp.get("threshold_pace", "4:15")) or 255
     vo2 = pace_sec(tp.get("vo2max_pace", "4:00")) or 240
 

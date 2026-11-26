@@ -31,7 +31,7 @@
       "variants": [
         {
           "id": "6x400",
-          "label": "6×400 @ 3:55",
+          "label": "6×400 @ 3:56",
           "scale": "light",
           "work_m": 2400,
           "blocks": [
@@ -52,7 +52,7 @@
         },
         {
           "id": "8x400",
-          "label": "8×400 @ 3:45",
+          "label": "8×400 @ 3:51",
           "scale": "light",
           "work_m": 3200,
           "blocks": [
@@ -73,7 +73,7 @@
         },
         {
           "id": "10x200",
-          "label": "10×200 @ 3:40",
+          "label": "10×200 @ 3:31",
           "scale": "medium",
           "work_m": 2000,
           "blocks": [
@@ -94,7 +94,7 @@
         },
         {
           "id": "5x800",
-          "label": "5×800 @ 3:55",
+          "label": "5×800 @ 3:56",
           "scale": "medium",
           "work_m": 4000,
           "blocks": [
@@ -115,7 +115,7 @@
         },
         {
           "id": "2x2k+800",
-          "label": "2×2К @ 4:05 + 1×800 @ 3:50",
+          "label": "2×2К @ 3:56 + 1×800 @ 3:46",
           "scale": "medium",
           "work_m": 4800,
           "blocks": [
@@ -148,7 +148,7 @@
         },
         {
           "id": "4x2k_vo2",
-          "label": "4×2К @ 4:10",
+          "label": "4×2К @ 4:01",
           "scale": "heavy",
           "work_m": 8000,
           "blocks": [
@@ -169,7 +169,7 @@
         },
         {
           "id": "5x2k",
-          "label": "5×2К @ 4:05",
+          "label": "5×2К @ 4:06",
           "scale": "heavy",
           "work_m": 10000,
           "blocks": [
@@ -190,7 +190,7 @@
         },
         {
           "id": "8x1k",
-          "label": "8×1К @ 3:50",
+          "label": "8×1К @ 3:46",
           "scale": "peak",
           "work_m": 8000,
           "blocks": [
@@ -211,7 +211,7 @@
         },
         {
           "id": "3x800prog+4x200",
-          "label": "3×800 с прогрессией 4:15→3:50 + 4×200 @ 3:45",
+          "label": "3×800 с прогрессией 4:11→3:56 + 4×200 @ 3:48",
           "scale": "medium",
           "work_m": 3200,
           "blocks": [
@@ -276,7 +276,7 @@
       "variants": [
         {
           "id": "4x1k_easy",
-          "label": "4×1К @ 4:20",
+          "label": "4×1К @ 4:31",
           "scale": "light",
           "work_m": 4000,
           "blocks": [
@@ -297,7 +297,7 @@
         },
         {
           "id": "4x1k",
-          "label": "4×1К @ 4:15",
+          "label": "4×1К @ 4:21",
           "scale": "medium",
           "work_m": 4000,
           "blocks": [
@@ -318,7 +318,7 @@
         },
         {
           "id": "5x1k",
-          "label": "5×1К @ 4:12",
+          "label": "5×1К @ 4:21",
           "scale": "medium",
           "work_m": 5000,
           "blocks": [
@@ -339,7 +339,7 @@
         },
         {
           "id": "6x800",
-          "label": "6×800 @ 4:10",
+          "label": "6×800 @ 4:16",
           "scale": "heavy",
           "work_m": 4800,
           "blocks": [
@@ -360,7 +360,7 @@
         },
         {
           "id": "8x800",
-          "label": "8×800 @ 4:08",
+          "label": "8×800 @ 4:11",
           "scale": "peak",
           "work_m": 6400,
           "blocks": [
@@ -399,7 +399,7 @@
       "variants": [
         {
           "id": "2x2k",
-          "label": "2×2К @ 4:15",
+          "label": "2×2К @ 4:26",
           "scale": "light",
           "work_m": 4000,
           "blocks": [
@@ -420,7 +420,7 @@
         },
         {
           "id": "3x2k",
-          "label": "3×2К @ 4:12",
+          "label": "3×2К @ 4:21",
           "scale": "medium",
           "work_m": 6000,
           "blocks": [
@@ -441,7 +441,7 @@
         },
         {
           "id": "4x2k",
-          "label": "4×2К @ 4:10",
+          "label": "4×2К @ 4:16",
           "scale": "heavy",
           "work_m": 8000,
           "blocks": [
@@ -462,7 +462,7 @@
         },
         {
           "id": "2x3k",
-          "label": "2×3К @ 4:12",
+          "label": "2×3К @ 4:21",
           "scale": "heavy",
           "work_m": 6000,
           "blocks": [
@@ -502,7 +502,7 @@
       "variants": [
         {
           "id": "4k",
-          "label": "4К tempo @ 4:30",
+          "label": "4К tempo @ 4:25",
           "scale": "light",
           "work_m": 4000,
           "blocks": [
@@ -520,7 +520,7 @@
         },
         {
           "id": "5k",
-          "label": "5К tempo @ 4:20",
+          "label": "5К tempo @ 4:15",
           "scale": "medium",
           "work_m": 5000,
           "blocks": [
@@ -538,7 +538,7 @@
         },
         {
           "id": "6k",
-          "label": "6К tempo @ 4:08",
+          "label": "6К tempo @ 4:03",
           "scale": "medium",
           "work_m": 6000,
           "blocks": [
@@ -556,7 +556,7 @@
         },
         {
           "id": "8k",
-          "label": "8К long tempo @ 4:12",
+          "label": "8К long tempo @ 4:07",
           "scale": "heavy",
           "work_m": 8000,
           "blocks": [
@@ -574,7 +574,7 @@
         },
         {
           "id": "10k",
-          "label": "10К long tempo @ 4:05",
+          "label": "10К long tempo @ 4:00",
           "scale": "peak",
           "work_m": 10000,
           "blocks": [
@@ -592,7 +592,7 @@
         },
         {
           "id": "12k",
-          "label": "12К long tempo @ 4:00",
+          "label": "12К long tempo @ 3:55",
           "scale": "peak",
           "work_m": 12000,
           "blocks": [
@@ -628,7 +628,7 @@
       "variants": [
         {
           "id": "3x1k+2x400",
-          "label": "3×1К @ 4:15 + 2×400 @ 3:45",
+          "label": "3×1К @ 4:26 + 2×400 @ 3:46",
           "scale": "light",
           "work_m": 3800,
           "blocks": [
@@ -661,7 +661,7 @@
         },
         {
           "id": "3x1k+2x800",
-          "label": "3×1К @ 4:12 + 2×800 @ 3:50",
+          "label": "3×1К @ 4:21 + 2×800 @ 3:51",
           "scale": "medium",
           "work_m": 4600,
           "blocks": [
@@ -694,7 +694,7 @@
         },
         {
           "id": "5k+4x400",
-          "label": "5К tempo @ 4:10 + 4×400 @ 3:45",
+          "label": "5К tempo @ 4:40 + 4×400 @ 3:46",
           "scale": "heavy",
           "work_m": 6600,
           "blocks": [
@@ -741,7 +741,7 @@
       "variants": [
         {
           "id": "800-600-400",
-          "label": "800 @ 4:20 → 600 @ 4:00 → 400 @ 3:45",
+          "label": "800 @ 4:25 → 600 @ 4:06 → 400 @ 3:41",
           "scale": "light",
           "work_m": 1800,
           "blocks": [
@@ -781,7 +781,7 @@
         },
         {
           "id": "1k-800-400",
-          "label": "1К @ 4:20 → 800 @ 3:55 → 400 @ 3:45",
+          "label": "1К @ 4:25 → 800 @ 4:06 → 400 @ 3:41",
           "scale": "medium",
           "work_m": 2200,
           "blocks": [
@@ -821,7 +821,7 @@
         },
         {
           "id": "1200-800-600-400",
-          "label": "1200 @ 4:20 → 800 @ 3:55 → 600 @ 3:50 → 400 @ 3:45",
+          "label": "1200 @ 4:30 → 800 @ 4:11 → 600 @ 3:51 → 400 @ 3:36",
           "scale": "heavy",
           "work_m": 3000,
           "blocks": [
@@ -887,7 +887,7 @@
       "variants": [
         {
           "id": "200-800 x4",
-          "label": "4 цикла: 200@5:10 + 800@3:50",
+          "label": "4 цикла: 200@5:15 + 800@3:56",
           "scale": "light",
           "work_m": 4000,
           "blocks": [
@@ -910,7 +910,7 @@
         },
         {
           "id": "200-800 x6",
-          "label": "6 циклов: 200@5:10 + 800@3:50",
+          "label": "6 циклов: 200@5:15 + 800@3:56",
           "scale": "medium",
           "work_m": 6000,
           "blocks": [
@@ -933,7 +933,7 @@
         },
         {
           "id": "200-800 x8",
-          "label": "8 циклов: 200@5:10 + 800@3:50",
+          "label": "8 циклов: 200@5:15 + 800@3:56",
           "scale": "heavy",
           "work_m": 8000,
           "blocks": [
@@ -1144,7 +1144,7 @@
       "variants": [
         {
           "id": "taper_1k",
-          "label": "1×1К @ 4:00 + 6×200 @ 3:45",
+          "label": "1×1К @ 3:56 + 6×200 @ 3:41",
           "scale": "light",
           "work_m": 2200,
           "blocks": [
@@ -1177,7 +1177,7 @@
         },
         {
           "id": "taper_400",
-          "label": "6×400 @ 3:50, отдых 90с",
+          "label": "6×400 @ 3:46, отдых 90с",
           "scale": "medium",
           "work_m": 2400,
           "blocks": [
@@ -1198,7 +1198,7 @@
         },
         {
           "id": "taper_2x1k",
-          "label": "2×1К @ 4:00, отдых 60с",
+          "label": "2×1К @ 3:56, отдых 60с",
           "scale": "heavy",
           "work_m": 2000,
           "blocks": [

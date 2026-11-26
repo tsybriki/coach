@@ -144,8 +144,24 @@ def control_points_by_week(season_plan: dict[str, Any]) -> dict[int, dict[str, A
 
 
 def vdot_of(athlete: dict[str, Any]) -> float:
-    """VDOT атлета — для темпов зон."""
-    return float(athlete.get("vdot") or 48.0)
+    """VDOT атлета — для темпов зон.
+
+    Форма живёт в `current_form.vo2max` (так её кладёт пайплайн), а не в
+    верхнем уровне профиля. Раньше здесь читался `athlete["vdot"]`, которого
+    в профиле нет, — и скрипт молча считал по форме 48 при любой форме
+    спортсмена. Теперь читается правильное поле, а запасной путь — профиль
+    по таблице Дэниэлса.
+    """
+    current = athlete.get("current_form") or {}
+    vdot = current.get("vo2max")
+    if vdot:
+        return float(vdot)
+    profile = STATE / "daniels_profile.json"
+    try:
+        data = json.loads(profile.read_text(encoding="utf-8"))
+        return float(data.get("vdot") or 48.0)
+    except (OSError, ValueError, KeyError, TypeError):
+        return 48.0
 
 
 def _segment_minutes(segment: Any, pace_by_zone: dict[str, float]) -> float:
