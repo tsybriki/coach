@@ -1074,7 +1074,7 @@
         "quality_scale": "heavy",
         "quality_minutes": 12,
         "quality_zones": {
-          "E": 929,
+          "E": 3901,
           "I": 3766,
           "T": 9600
         }
@@ -1416,7 +1416,7 @@
         "quality_scale": "heavy",
         "quality_minutes": 12,
         "quality_zones": {
-          "E": 1300,
+          "E": 3715,
           "I": 5900,
           "T": 4800
         }
@@ -1484,7 +1484,7 @@
         "quality_scale": "heavy",
         "quality_minutes": 40,
         "quality_zones": {
-          "E": 557,
+          "E": 2229,
           "I": 5021,
           "T": 9231
         }
@@ -1552,7 +1552,7 @@
         "quality_scale": "medium",
         "quality_minutes": 526,
         "quality_zones": {
-          "E": 4258,
+          "E": 5001,
           "I": 3879,
           "R": 2400,
           "T": 9600
@@ -1621,7 +1621,7 @@
         "quality_scale": "medium",
         "quality_minutes": 911,
         "quality_zones": {
-          "E": 6043,
+          "E": 8272,
           "I": 7800,
           "R": 4000,
           "T": 9600
@@ -1690,7 +1690,7 @@
         "quality_scale": "heavy",
         "quality_minutes": 8,
         "quality_zones": {
-          "E": 743,
+          "E": 3529,
           "I": 5021,
           "T": 11200
         }
@@ -1758,7 +1758,7 @@
         "quality_scale": "medium",
         "quality_minutes": 182,
         "quality_zones": {
-          "E": 6229,
+          "E": 7901,
           "I": 5021,
           "R": 4000,
           "T": 16000
@@ -1827,7 +1827,7 @@
         "quality_scale": "heavy",
         "quality_minutes": 8,
         "quality_zones": {
-          "E": 743,
+          "E": 3529,
           "I": 5021,
           "T": 11200
         }
@@ -1895,7 +1895,7 @@
         "quality_scale": "medium",
         "quality_minutes": 740,
         "quality_zones": {
-          "E": 2286,
+          "E": 4144,
           "I": 2879,
           "R": 800,
           "T": 22831
@@ -1964,7 +1964,7 @@
         "quality_scale": "medium",
         "quality_minutes": 740,
         "quality_zones": {
-          "E": 2286,
+          "E": 4144,
           "I": 2879,
           "R": 800,
           "T": 22831
@@ -2033,7 +2033,7 @@
         "quality_scale": "light",
         "quality_minutes": 740,
         "quality_zones": {
-          "E": 929,
+          "E": 2601,
           "I": 879,
           "T": 19200
         }
@@ -2101,7 +2101,7 @@
         "quality_scale": "medium",
         "quality_minutes": 577,
         "quality_zones": {
-          "E": 2343,
+          "E": 3458,
           "I": 2000,
           "R": 1600,
           "T": 13231
@@ -2170,7 +2170,7 @@
         "quality_scale": "medium",
         "quality_minutes": 577,
         "quality_zones": {
-          "E": 3515,
+          "E": 5372,
           "I": 5000,
           "R": 2400,
           "T": 4000
@@ -2239,7 +2239,7 @@
         "quality_scale": "medium",
         "quality_minutes": 832,
         "quality_zones": {
-          "E": 2372,
+          "E": 3486,
           "R": 2000,
           "T": 17231
         }
@@ -2307,7 +2307,7 @@
         "quality_scale": "medium",
         "quality_minutes": 370,
         "quality_zones": {
-          "E": 1172,
+          "E": 2286,
           "R": 800,
           "T": 14031
         }
