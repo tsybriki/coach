@@ -105,7 +105,7 @@
       "_season_week_end": 20,
       "load_range_h": [
         11.42,
-        12.65
+        12.52
       ],
       "run_km_range": [
         65,
@@ -937,9 +937,9 @@
         "quality_scale": "heavy",
         "quality_minutes": 370,
         "quality_zones": {
-          "E": 5986,
+          "E": 6786,
           "I": 4393,
-          "R": 3200,
+          "R": 4000,
           "T": 8000
         }
       },
@@ -1004,10 +1004,10 @@
         "plan_week": 8,
         "quality_goal": "time_trial",
         "quality_scale": "medium",
-        "quality_minutes": 911,
+        "quality_minutes": 182,
         "quality_zones": {
-          "E": 8000,
-          "R": 8000,
+          "E": 4000,
+          "R": 4000,
           "T": 9231
         }
       },
@@ -1021,46 +1021,46 @@
       "run_km": 60,
       "long_km": 15,
       "quality": {
-        "goal": "tempo",
-        "scale": "heavy",
+        "goal": "threshold_speed",
+        "scale": "medium",
         "_note": "Конкретная структура выбирается при планировании недели из state/workout_templates.json по (goal, scale) + guard объёма.",
-        "goal_text": "Развиваем аэробную мощность",
-        "scale_text": "высокая интенсивность",
-        "develops": "Непрерывная работа на Z4 — верх аэробной зоны, аэробная мощность",
-        "variant_id": "8k",
-        "work_m": 8000,
-        "label": "8К long tempo @ 4:07"
+        "goal_text": "Развиваем threshold pace",
+        "scale_text": "средняя интенсивность",
+        "develops": "Скорость на пороге аэробного порога (LTH) — короткие отрезки по 0.8–1К",
+        "variant_id": "4x1k",
+        "work_m": 4000,
+        "label": "4×1К @ 4:21"
       },
       "core": "2×30м",
       "bike": "2×60м",
       "swim": "1×40м",
-      "total_h": 9.62,
+      "total_h": 9.84,
       "phase": "run_build",
       "_total_h_model": {
-        "run_h": 5.96,
+        "run_h": 6.18,
         "bike_h": 2.0,
         "swim_h": 0.67,
         "ofp_h": 1.0,
         "note": "вычислено моделью нагрузки пайплайна"
       },
       "run_km_long": 15.0,
-      "run_km_quality": 8.0,
-      "run_km_easy": 37.0,
+      "run_km_quality": 4.0,
+      "run_km_easy": 41.0,
       "intensity_pct": 8.0,
       "deload": false,
       "deload_pct": 4.2,
       "sessions_target": 8,
       "_load_breakdown": {
-        "run_h": 5.96,
+        "run_h": 6.18,
         "run_long_h": 1.4,
-        "run_easy_h": 3.44,
-        "run_quality_h": 1.12,
+        "run_easy_h": 3.82,
+        "run_quality_h": 0.97,
         "bike_h": 2.0,
         "swim_h": 0.67,
         "ofp_h": 1.0,
-        "total_h": 9.62,
-        "quality_min": 67,
-        "quality_work_km": 8.0,
+        "total_h": 9.84,
+        "quality_min": 58,
+        "quality_work_km": 4.0,
         "run_km": 60.0,
         "long_km": 15.0,
         "_model": "длинная по Z2 + качественная по темпу цели (с отдыхом) + остальное по Z2"
@@ -1070,12 +1070,13 @@
         "daniels_phase": 2,
         "program_week": 9,
         "plan_week": 9,
-        "quality_goal": "tempo",
-        "quality_scale": "heavy",
-        "quality_minutes": 12,
+        "quality_goal": "threshold_speed",
+        "quality_scale": "medium",
+        "quality_minutes": 911,
         "quality_zones": {
-          "E": 3901,
+          "E": 7901,
           "I": 3766,
+          "R": 4000,
           "T": 9600
         }
       },
@@ -1210,10 +1211,10 @@
         "quality_scale": "medium",
         "quality_minutes": 182,
         "quality_zones": {
-          "E": 5300,
-          "I": 879,
+          "E": 6786,
+          "I": 4393,
           "R": 4000,
-          "T": 9600
+          "T": 6923
         }
       },
       "easy_runs": 0,
@@ -1281,7 +1282,7 @@
         "quality_zones": {
           "E": 5672,
           "R": 4800,
-          "T": 26385
+          "T": 21923
         }
       },
       "easy_runs": 2,
@@ -1347,10 +1348,10 @@
         "quality_scale": "medium",
         "quality_minutes": 182,
         "quality_zones": {
-          "E": 5300,
-          "I": 879,
+          "E": 6786,
+          "I": 4393,
           "R": 4000,
-          "T": 9600
+          "T": 6923
         }
       },
       "easy_runs": 0,
@@ -1414,7 +1415,7 @@
         "plan_week": 13,
         "quality_goal": "tempo",
         "quality_scale": "heavy",
-        "quality_minutes": 12,
+        "quality_minutes": 371,
         "quality_zones": {
           "E": 3715,
           "I": 5900,
@@ -1431,46 +1432,46 @@
       "run_km": 66,
       "long_km": 16,
       "quality": {
-        "goal": "tempo",
-        "scale": "heavy",
+        "goal": "threshold_speed",
+        "scale": "medium",
         "_note": "Конкретная структура выбирается при планировании недели из state/workout_templates.json по (goal, scale) + guard объёма.",
-        "goal_text": "Развиваем аэробную мощность",
-        "scale_text": "высокая интенсивность",
-        "develops": "Непрерывная работа на Z4 — верх аэробной зоны, аэробная мощность",
-        "variant_id": "8k",
-        "work_m": 8000,
-        "label": "8К long tempo @ 4:07"
+        "goal_text": "Развиваем threshold pace",
+        "scale_text": "средняя интенсивность",
+        "develops": "Скорость на пороге аэробного порога (LTH) — короткие отрезки по 0.8–1К",
+        "variant_id": "4x1k",
+        "work_m": 4000,
+        "label": "4×1К @ 4:21"
       },
       "core": "2×30м",
       "bike": "2×75м",
       "swim": "2×45м",
-      "total_h": 11.51,
+      "total_h": 11.74,
       "phase": "run_specific",
       "_total_h_model": {
-        "run_h": 6.51,
+        "run_h": 6.74,
         "bike_h": 2.5,
         "swim_h": 1.5,
         "ofp_h": 1.0,
         "note": "вычислено моделью нагрузки пайплайна"
       },
       "run_km_long": 16.0,
-      "run_km_quality": 8.0,
-      "run_km_easy": 42.0,
+      "run_km_quality": 4.0,
+      "run_km_easy": 46.0,
       "intensity_pct": 12.0,
       "deload": false,
       "deload_pct": 0.0,
       "sessions_target": 8,
       "_load_breakdown": {
-        "run_h": 6.51,
+        "run_h": 6.74,
         "run_long_h": 1.49,
-        "run_easy_h": 3.91,
-        "run_quality_h": 1.12,
+        "run_easy_h": 4.28,
+        "run_quality_h": 0.97,
         "bike_h": 2.5,
         "swim_h": 1.5,
         "ofp_h": 1.0,
-        "total_h": 11.51,
-        "quality_min": 67,
-        "quality_work_km": 8.0,
+        "total_h": 11.74,
+        "quality_min": 58,
+        "quality_work_km": 4.0,
         "run_km": 66.0,
         "long_km": 16.0,
         "_model": "длинная по Z2 + качественная по темпу цели (с отдыхом) + остальное по Z2"
@@ -1480,12 +1481,13 @@
         "daniels_phase": 3,
         "program_week": 14,
         "plan_week": 14,
-        "quality_goal": "tempo",
-        "quality_scale": "heavy",
-        "quality_minutes": 40,
+        "quality_goal": "threshold_speed",
+        "quality_scale": "medium",
+        "quality_minutes": 182,
         "quality_zones": {
-          "E": 2229,
+          "E": 6229,
           "I": 5021,
+          "R": 4000,
           "T": 9231
         }
       },
@@ -1550,7 +1552,7 @@
         "plan_week": 15,
         "quality_goal": "time_trial",
         "quality_scale": "medium",
-        "quality_minutes": 526,
+        "quality_minutes": 740,
         "quality_zones": {
           "E": 5001,
           "I": 3879,
@@ -1624,7 +1626,7 @@
           "E": 8272,
           "I": 7800,
           "R": 4000,
-          "T": 9600
+          "T": 6923
         }
       },
       "easy_runs": 0,
@@ -1637,23 +1639,23 @@
       "run_km": 68,
       "long_km": 17,
       "quality": {
-        "goal": "vo2max",
+        "goal": "tempo",
         "scale": "heavy",
         "_note": "Конкретная структура выбирается при планировании недели из state/workout_templates.json по (goal, scale) + guard объёма.",
-        "goal_text": "Развиваем VO2max",
+        "goal_text": "Развиваем аэробную мощность",
         "scale_text": "высокая интенсивность",
-        "develops": "Аэробная мощность — верхняя граница аэробной системы",
-        "variant_id": "4x2k_vo2",
+        "develops": "Непрерывная работа на Z4 — верх аэробной зоны, аэробная мощность",
+        "variant_id": "8k",
         "work_m": 8000,
-        "label": "4×2К @ 4:01"
+        "label": "8К long tempo @ 4:07"
       },
       "core": "2×30м",
       "bike": "2×90м",
       "swim": "2×45м",
-      "total_h": 12.47,
+      "total_h": 12.2,
       "phase": "run_specific",
       "_total_h_model": {
-        "run_h": 6.97,
+        "run_h": 6.7,
         "bike_h": 3.0,
         "swim_h": 1.5,
         "ofp_h": 1.0,
@@ -1667,15 +1669,15 @@
       "deload_pct": 9.1,
       "sessions_target": 8,
       "_load_breakdown": {
-        "run_h": 6.97,
+        "run_h": 6.7,
         "run_long_h": 1.58,
         "run_easy_h": 4.0,
-        "run_quality_h": 1.38,
+        "run_quality_h": 1.12,
         "bike_h": 3.0,
         "swim_h": 1.5,
         "ofp_h": 1.0,
-        "total_h": 12.47,
-        "quality_min": 83,
+        "total_h": 12.2,
+        "quality_min": 67,
         "quality_work_km": 8.0,
         "run_km": 68.0,
         "long_km": 17.0,
@@ -1686,12 +1688,12 @@
         "daniels_phase": 3,
         "program_week": 17,
         "plan_week": 17,
-        "quality_goal": "vo2max",
+        "quality_goal": "tempo",
         "quality_scale": "heavy",
-        "quality_minutes": 8,
+        "quality_minutes": 370,
         "quality_zones": {
-          "E": 3529,
-          "I": 5021,
+          "E": 5759,
+          "I": 10042,
           "T": 11200
         }
       },
@@ -1761,7 +1763,7 @@
           "E": 7901,
           "I": 5021,
           "R": 4000,
-          "T": 16000
+          "T": 11538
         }
       },
       "easy_runs": 0,
@@ -1774,23 +1776,23 @@
       "run_km": 70,
       "long_km": 18,
       "quality": {
-        "goal": "vo2max",
+        "goal": "tempo",
         "scale": "heavy",
         "_note": "Конкретная структура выбирается при планировании недели из state/workout_templates.json по (goal, scale) + guard объёма.",
-        "goal_text": "Развиваем VO2max",
+        "goal_text": "Развиваем аэробную мощность",
         "scale_text": "высокая интенсивность",
-        "develops": "Аэробная мощность — верхняя граница аэробной системы",
-        "variant_id": "4x2k_vo2",
+        "develops": "Непрерывная работа на Z4 — верх аэробной зоны, аэробная мощность",
+        "variant_id": "8k",
         "work_m": 8000,
-        "label": "4×2К @ 4:01"
+        "label": "8К long tempo @ 4:07"
       },
       "core": "2×30м",
       "bike": "2×90м",
       "swim": "2×45м",
-      "total_h": 12.65,
+      "total_h": 12.39,
       "phase": "run_specific",
       "_total_h_model": {
-        "run_h": 7.15,
+        "run_h": 6.89,
         "bike_h": 3.0,
         "swim_h": 1.5,
         "ofp_h": 1.0,
@@ -1804,15 +1806,15 @@
       "deload_pct": 0.0,
       "sessions_target": 8,
       "_load_breakdown": {
-        "run_h": 7.15,
+        "run_h": 6.89,
         "run_long_h": 1.68,
         "run_easy_h": 4.09,
-        "run_quality_h": 1.38,
+        "run_quality_h": 1.12,
         "bike_h": 3.0,
         "swim_h": 1.5,
         "ofp_h": 1.0,
-        "total_h": 12.65,
-        "quality_min": 83,
+        "total_h": 12.39,
+        "quality_min": 67,
         "quality_work_km": 8.0,
         "run_km": 70.0,
         "long_km": 18.0,
@@ -1823,12 +1825,12 @@
         "daniels_phase": 3,
         "program_week": 26,
         "plan_week": 17,
-        "quality_goal": "vo2max",
+        "quality_goal": "tempo",
         "quality_scale": "heavy",
-        "quality_minutes": 8,
+        "quality_minutes": 370,
         "quality_zones": {
-          "E": 3529,
-          "I": 5021,
+          "E": 5759,
+          "I": 10042,
           "T": 11200
         }
       },
@@ -1893,12 +1895,12 @@
         "plan_week": 19,
         "quality_goal": "taper_race_pace",
         "quality_scale": "medium",
-        "quality_minutes": 740,
+        "quality_minutes": 1053,
         "quality_zones": {
-          "E": 4144,
-          "I": 2879,
-          "R": 800,
-          "T": 22831
+          "E": 6058,
+          "I": 6400,
+          "R": 2800,
+          "T": 6400
         }
       },
       "easy_runs": 0,
@@ -1962,12 +1964,12 @@
         "plan_week": 19,
         "quality_goal": "taper_race_pace",
         "quality_scale": "medium",
-        "quality_minutes": 740,
+        "quality_minutes": 1053,
         "quality_zones": {
-          "E": 4144,
-          "I": 2879,
-          "R": 800,
-          "T": 22831
+          "E": 6058,
+          "I": 6400,
+          "R": 2800,
+          "T": 6400
         }
       },
       "easy_runs": 0,
@@ -2031,11 +2033,12 @@
         "plan_week": 20,
         "quality_goal": "time_trial",
         "quality_scale": "light",
-        "quality_minutes": 740,
+        "quality_minutes": 572,
         "quality_zones": {
-          "E": 2601,
-          "I": 879,
-          "T": 19200
+          "E": 5086,
+          "I": 3000,
+          "R": 3600,
+          "T": 7815
         }
       },
       "easy_runs": 3,
@@ -2099,12 +2102,12 @@
         "plan_week": 21,
         "quality_goal": "taper_race_pace",
         "quality_scale": "medium",
-        "quality_minutes": 577,
+        "quality_minutes": 1864,
         "quality_zones": {
-          "E": 3458,
-          "I": 2000,
-          "R": 1600,
-          "T": 13231
+          "E": 3115,
+          "I": 800,
+          "R": 2000,
+          "T": 19985
         }
       },
       "easy_runs": 3,
@@ -2168,12 +2171,12 @@
         "plan_week": 22,
         "quality_goal": "taper_race_pace",
         "quality_scale": "medium",
-        "quality_minutes": 577,
+        "quality_minutes": 1060,
         "quality_zones": {
-          "E": 5372,
-          "I": 5000,
-          "R": 2400,
-          "T": 4000
+          "E": 6944,
+          "I": 6000,
+          "R": 3200,
+          "T": 4800
         }
       },
       "easy_runs": 3,
@@ -2309,7 +2312,7 @@
         "quality_zones": {
           "E": 2286,
           "R": 800,
-          "T": 14031
+          "T": 4800
         }
       },
       "easy_runs": 1,
